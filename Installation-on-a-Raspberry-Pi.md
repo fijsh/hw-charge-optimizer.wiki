@@ -51,3 +51,71 @@ These instructions are tested on [DietPi](https://dietpi.com/).
 ---
 
 I use [WinScp](https://winscp.net/eng/index.php) to make a connection to my Raspberry Pi and copy the files.
+
+## Running as a Service (recommended)
+
+### 6. Run as a Service (Systemd)
+
+To run the app in the background and restart on reboot:
+
+1. **Create a systemd service file (example for `DietPi`):**
+
+   ```bash
+   sudo nano /etc/systemd/system/hwco.service
+   ```
+
+   Paste the following (adjust paths as needed):
+
+   ```
+    [Unit]
+    Description=Homewizard Charge Optimizer for dynamic tariffs
+    After=network.target
+    
+    [Service]
+    WorkingDirectory=/usr/local/bin/hwco
+    ExecStart=/home/dietpi/.dotnet/dotnet /usr/local/bin/hwco/hwco.dll
+    Restart=on-failure
+    User=dietpi
+    Environment=DOTNET_ROOT=/home/dietpi/.dotnet
+    Environment=PATH=/home/dietpi/.dotnet:/usr/local/bin:/usr/bin:/bin
+    
+    [Install]
+    WantedBy=multi-user.target
+
+   ```
+
+2. **Enable and start the service:**
+
+   ```bash
+   sudo systemctl enable hwco
+   sudo systemctl start hwco
+   ```
+
+3. **Check status and logs:**
+
+   Don't forget to create the `logs` sub folder and give the service user write permissions to the `logs` folder.
+   To check the status and logs:
+   ```bash
+   sudo systemctl status hwco
+   tail -f /usr/local/bin/hwco/logs/app[date].log
+   ```
+
+   You could also use `nano` to check the contents of the log files.
+
+---
+
+## Updating the Application
+
+Make sure to stop the service first before updating and overwriting the application files.
+
+1. Stop the service:
+   ```bash
+   sudo systemctl stop hwco
+   ```
+2. Copy new files or re-publish.
+3. Start the service:
+   ```bash
+   sudo systemctl start hwco
+   ```
+
+---
