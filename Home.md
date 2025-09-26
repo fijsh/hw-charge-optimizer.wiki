@@ -90,7 +90,7 @@ D | Indicates whether the battery is scheduled to Discharge during this hour. 'Y
 ChargeQty | The amount of energy (in kWh) to be charged during this hour.
 DischargeQty | The amount of energy (in kWh) to be discharged during this hour.
 SoC | The State of Charge of the battery at the end of the hour (in kWh).
-Tariff €/kWh | The electricity price for that hour, in euros per kilowatt-hour.
+Tariff €/kWh | The electricity price for that hour, in euro cents per kilowatt-hour.
 
 
 <hr>
