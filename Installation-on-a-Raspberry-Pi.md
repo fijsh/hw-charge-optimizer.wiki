@@ -28,7 +28,7 @@ These instructions are tested on [DietPi](https://dietpi.com/).
 
 ---
 
-### Deploy Homewizard Battery Optimizer
+## Deploy Homewizard Battery Optimizer
 
 1. **Clone or copy the repository to your Pi:**
    ```bash
