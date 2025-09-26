@@ -54,8 +54,6 @@ I use [WinScp](https://winscp.net/eng/index.php) to make a connection to my Rasp
 
 ## Running as a Service (recommended)
 
-### 6. Run as a Service (Systemd)
-
 To run the app in the background and restart on reboot:
 
 1. **Create a systemd service file (example for `DietPi`):**
