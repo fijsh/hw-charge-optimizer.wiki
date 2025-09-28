@@ -71,7 +71,7 @@ To run the app in the background and restart on reboot:
     
     [Service]
     WorkingDirectory=/usr/local/bin/hwco
-    ExecStart=/home/dietpi/.dotnet/dotnet /usr/local/bin/hwco/hwco.dll
+    ExecStart=/home/dietpi/.dotnet/dotnet /usr/local/bin/hwco/hwco.dll --service
     Restart=on-failure
     User=dietpi
     Environment=DOTNET_ROOT=/home/dietpi/.dotnet
@@ -81,6 +81,8 @@ To run the app in the background and restart on reboot:
     WantedBy=multi-user.target
 
    ```
+
+   **Note the --service argument to start the app as a background service!**
 
 2. **Enable and start the service:**
 
