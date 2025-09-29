@@ -82,7 +82,7 @@ To run the app in the background and restart on reboot:
 
    ```
 
-   **Note the --service argument to start the app as a background service!**
+   **Note the `--service` argument to start the app as a background service!**
 
 2. **Enable and start the service:**
 
