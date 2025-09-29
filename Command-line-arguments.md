@@ -13,13 +13,13 @@ Argument | Description
 
 
 <h3>🧪 Example Usage</h3>
-<pre><code class="language-bash">hwco--report
+<pre><code class="language-bash">./hwco --report
 </code></pre>
 <p>Generates a full optimization report in the console.</p>
-<pre><code class="language-bash">hwco--chart
+<pre><code class="language-bash">./hwco --chart
 </code></pre>
 <p>Displays a graphical representation of the schedule.</p>
-<pre><code class="language-bash">hwco--service
+<pre><code class="language-bash">./hwco --service
 </code></pre>
 <p>Starts the application in service mode, polling and optimizing at regular intervals.</p>
 <hr>
