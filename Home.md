@@ -31,7 +31,7 @@
 <hr>
 <h3>📊 Full Optimization Schedule</h3>
 
-Local Time | C | D | ChargeQty | DischargeQty | SoC | Tariff €/kWh
+Local Time | C | D | CQ | DQ | SoC | Tariff €/kWh
 -- | -- | -- | -- | -- | -- | --
 26/09 13:00 |   |   | 0.00 | 0.00 | 1.40 | 23.19072
 26/09 14:00 |   |   | 0.00 | 0.00 | 1.40 | 23.32624
@@ -87,8 +87,8 @@ Column | Meaning
 Local Time | The timestamp for each hourly interval in local time (e.g., 26/09 13:00).
 C | Indicates whether the battery is scheduled to Charge during this hour. 'Y' means yes, 'n' means no.
 D | Indicates whether the battery is scheduled to Discharge during this hour. 'Y' means yes, 'n' means no.
-ChargeQty | The expected amount of energy (in kWh) to be charged during this hour.
-DischargeQty | The expected amount of energy (in kWh) to be discharged during this hour.
+CQ | The expected amount of energy (in kWh) to be charged during this hour.
+DQ | The expected amount of energy (in kWh) to be discharged during this hour.
 SoC | The expected State of Charge of the battery at the end of the hour (in kWh).
 Tariff €/kWh | The electricity price for that hour, in euro cents per kilowatt-hour.
 
