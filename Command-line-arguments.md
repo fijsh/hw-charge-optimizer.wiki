@@ -11,7 +11,6 @@ Argument | Description
 --chart (-c) | Produces a visual chart of the charge/discharge schedule. Useful for quick analysis or presentation.
 --service (-s) | Runs the optimizer as a background service. Ideal for continuous operation on devices like Raspberry Pi.
 
-
 <h3>🧪 Example Usage</h3>
 <pre><code class="language-bash">./hwco --report
 </code></pre>
@@ -23,6 +22,5 @@ Argument | Description
 </code></pre>
 <p>Starts the application in service mode, polling and optimizing at regular intervals.</p>
 <hr>
-<!--EndFragment-->
 </body>
 </html>
