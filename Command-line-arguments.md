@@ -55,6 +55,8 @@ Net cost:              € -1.00
 <p>Generates a full optimization report in the console.</p>
 <pre><code class="language-bash">./hwco --chart
 </code></pre>
+Example output:
+<img width="1200" height="600" alt="battery-schedule-29-09-2025-125641" src="https://github.com/user-attachments/assets/84e09953-a233-40a0-9de5-129f52d73422" />
 <p>Displays a graphical representation of the schedule.</p>
 <pre><code class="language-bash">./hwco --service
 </code></pre>
@@ -62,3 +64,4 @@ Net cost:              € -1.00
 <hr>
 </body>
 </html>
+
