@@ -7,9 +7,9 @@
 
 Argument | Description
 -- | --
---report | Generates a textual report of the optimized charge schedule. Outputs detailed hourly decisions, SoC, and cost summary.
---chart | Produces a visual chart of the charge/discharge schedule. Useful for quick analysis or presentation.
---service | Runs the optimizer as a background service. Ideal for continuous operation on devices like Raspberry Pi.
+--report (-r) | Generates a textual report of the optimized charge schedule. Outputs detailed hourly decisions, SoC, and cost summary.
+--chart (-c) | Produces a visual chart of the charge/discharge schedule. Useful for quick analysis or presentation.
+--service (-s) | Runs the optimizer as a background service. Ideal for continuous operation on devices like Raspberry Pi.
 
 
 <h3>🧪 Example Usage</h3>
